@@ -51,7 +51,10 @@ server/ → Backend APIs and database logic
 
 ## Screenshots
 
-(Add screenshots here later)
+<img width="1906" height="941" alt="image" src="https://github.com/user-attachments/assets/accd7815-d033-4e08-b00b-02ed0dc3bbd0" />
+
+<img width="1747" height="875" alt="image" src="https://github.com/user-attachments/assets/4bfa8f82-5c04-4797-8d0a-b61c8efe6c50" />
+
 
 ---
 
